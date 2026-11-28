@@ -6,9 +6,9 @@
 # load balancer. Optional Let's Encrypt/Certbot SSL steps are documented at the end of the script. The
 # original has no shebang line: run it with 'bash Deploy-Guacamole-App.sh'.
 #
-# Author  : <confirm>
-# Updated : <yyyy-mm-dd>
-# Tested  : <confirm>
+# Author  : Unknown
+# Updated : 28-11-2026
+# Tested  : Work in progress
 # Context : Run manually from a workstation or Cloud Shell
 # Requires: Azure CLI signed in (az login), bash, rights to create resources in the subscription
 # Warning : LAB/DEMO ONLY. MySQL firewall open to the whole internet, SSL enforcement off, placeholder
