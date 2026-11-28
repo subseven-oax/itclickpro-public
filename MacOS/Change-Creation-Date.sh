@@ -6,9 +6,9 @@
 #
 # Useful for photos and videos copied from online sources, which otherwise get the download date.
 #
-# Author  : <confirm>
-# Updated : <yyyy-mm-dd>
-# Tested  : <confirm>
+# Author  : Victor Valentin
+# Updated : 22-11-2024
+# Tested  : Yes, on Macbook Pro M1
 # Context : Run manually in Terminal
 # Requires: macOS (BSD date and touch), sudo
 # Link    : https://github.com/subseven-oax/itclickpro-public/tree/main/MacOS
