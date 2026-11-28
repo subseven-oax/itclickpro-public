@@ -1,9 +1,19 @@
 #!/bin/bash
 
-# This script changes the creation date and time of a file based on its filename, this is useful when you copied photos/videos from online sources
-# as the files will have the creation date as the day and time when they were downloaded.  The script assumes the filename is in the following format:
-# yyyymmdd_hhmmss.xxx i.e. 20241109_163451.jpg
+# ==============================================================================
+# Change-Creation-Date.sh
+#   Sets a file's creation date from a yyyymmdd_hhmmss filename (e.g. 20241109_163451.jpg).
 #
+# Useful for photos and videos copied from online sources, which otherwise get the download date.
+#
+# Author  : <confirm>
+# Updated : <yyyy-mm-dd>
+# Tested  : <confirm>
+# Context : Run manually in Terminal
+# Requires: macOS (BSD date and touch), sudo
+# Link    : https://github.com/subseven-oax/itclickpro-public/tree/main/MacOS
+# ==============================================================================
+
 # To use this script:
 # Save it to a file, for example, change-creation-date.sh
 # Make the script executable by running chmod +x change-creation-date.sh

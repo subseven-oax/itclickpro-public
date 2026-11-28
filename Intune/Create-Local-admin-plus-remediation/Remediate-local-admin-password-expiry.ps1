@@ -1,3 +1,20 @@
+<#
+.SYNOPSIS
+    Remediation: sets a local account and its password to never expire.
+.DESCRIPTION
+    Applies PasswordNeverExpires and AccountNeverExpires, and sets the ADSI UserFlags bit 0x10000.
+    $accountName is a placeholder (ExistingAdmin).
+.NOTES
+    Author  : <confirm>
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Intune remediation (remediation script), run-as account: <confirm>
+    Requires: Admin/SYSTEM rights
+    Exit    : No explicit exit code
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/Intune/Create-Local-admin-plus-remediation
+#>
+
 # Define the account name
 $accountName = "ExistingAdmin"
 

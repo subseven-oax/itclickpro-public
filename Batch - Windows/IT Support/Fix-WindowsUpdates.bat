@@ -1,3 +1,18 @@
+REM ==============================================================================
+REM Fix-WindowsUpdates.bat
+REM   Resets Windows Update by renaming the SoftwareDistribution and catroot2 folders.
+REM
+REM Stops wuauserv, bits and cryptsvc, renames both folders to .old (not deleted), restarts the services
+REM and triggers an update detection.
+REM
+REM Author  : <confirm>
+REM Updated : <yyyy-mm-dd>
+REM Tested  : <confirm>
+REM Context : Run manually
+REM Requires: Run as administrator
+REM Link    : https://github.com/subseven-oax/itclickpro-public/tree/main/Batch%20-%20Windows/IT%20Support
+REM ==============================================================================
+
 REM Fix Windows Update by renaming the SoftwareDistribution and catroot2 folders
 REM This will force Windows Update to create new folders and download updates again, which can fix issues with Windows Update not working properly
 REM Note that this will not delete the old folders, so if you need to restore them, you can just rename them back

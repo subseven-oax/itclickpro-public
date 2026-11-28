@@ -1,5 +1,17 @@
-﻿# This script search one or many strings in the contents of one or many files, the results will show the full path of the file, the line where the string was found, and what string was found
-# Replace string-1, string-2, etc. with the strings to search
+﻿<#
+.SYNOPSIS
+    Searches files recursively for one or more strings and lists path, line number and string found.
+.DESCRIPTION
+    Edit $searchWords (strings to find) and the path in Get-ChildItem (currently C:\Full_path\). Use
+    -Include to limit the file types.
+.NOTES
+    Author  : <confirm>
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Run manually
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/PowerShell/General
+#>
 
 $searchWords = @('string-1','string-2','string-x')
 

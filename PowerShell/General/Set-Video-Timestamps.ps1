@@ -1,17 +1,22 @@
-## .SYNOPSIS
-##     Changes the creation date of converted MP4 files based on the date in their filename.
-## 
-## .DESCRIPTION
-##     This script processes all MP4 files ending with "_Converted.mp4" in a specified folder.
-##     It extracts the date/time from the filename (in format 'yyyymmdd_hhmmss' or 'yyyy-mm-dd hh-mm-ss')
-##     and updates the file's creation date accordingly.
-## 
-## .PARAMETER FolderPath
-##     The folder path containing the MP4 files to process.
-## 
-## .EXAMPLE
-##     .\Set-Video-Timestamps.ps1 -FolderPath "E:\Automatic Upload\Samsung SM-S938B\DCIM\Camera"
-##
+<#
+.SYNOPSIS
+    Sets the creation and last-write time of converted MP4 files from the date in their filename.
+.DESCRIPTION
+    Processes *_Converted*.mp4 files. Reads the date from 'yyyymmdd_hhmmss' or 'yyyy-mm-dd hh-mm-ss' at
+    the start of the filename. Similar to UpdateMp4Timestamps.ps1, which sets only the creation time.
+.PARAMETER FolderPath
+    Folder containing the MP4 files to process.
+.EXAMPLE
+    .\Set-Video-Timestamps.ps1 -FolderPath "E:\Automatic Upload\Samsung SM-S938B\DCIM\Camera"
+.NOTES
+    Author  : <confirm>
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Run manually
+    Exit    : Exits if the folder is not found
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/PowerShell/General
+#>
 
 Param(
     [Parameter(Mandatory=$true)]

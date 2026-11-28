@@ -1,3 +1,23 @@
+<#
+.SYNOPSIS
+    Finds files that contain a string, as plain text or as hex-encoded UTF-8 bytes.
+.DESCRIPTION
+    Prints the path of each file with a match.
+.PARAMETER SearchRoot
+    Folder to search recursively (default: current folder).
+.PARAMETER SearchString
+    String to find (default: target).
+.EXAMPLE
+    .\SearchString.ps1 -SearchRoot "C:\Temp" -SearchString "apikey"
+.NOTES
+    Author  : <confirm>
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Run manually
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/PowerShell/General
+#>
+
 param (
     [string]$SearchRoot = ".",
     [string]$SearchString = "target"

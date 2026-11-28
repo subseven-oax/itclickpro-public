@@ -1,3 +1,23 @@
+<#
+.SYNOPSIS
+    Remediation: installs or updates RustDesk, applies your server config and emails the ID and password.
+.DESCRIPTION
+    Downloads the latest release, installs it silently with the service, applies $rustdesk_cfg, sets a
+    random 12-letter password and emails the ID and password to your IT team through Brevo SMTP.
+.NOTES
+    Author  : ItClick Pro (modified); original by the RustDesk team
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Intune remediation (remediation script), run-as account: <confirm>
+    Requires: Fill in $rustdesk_cfg and the SMTP/email settings; admin/SYSTEM rights; internet access
+    Exit    : No explicit exit codes
+    Warning : SMTP credentials are stored in plain text in the script, and the RustDesk password is
+              written to the script output and emailed.
+    Credits : https://rustdesk.com/docs/en/self-host/client-deployment/
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/Intune/Install-RustDeskClient
+#>
+
 $ErrorActionPreference= 'silentlycontinue'
 ################################## Please Fill Below This Line #########################################
 # This script has been originally create by the RustDesk Team and modified by ItClick Pro

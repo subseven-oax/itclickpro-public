@@ -1,3 +1,23 @@
+<#
+.SYNOPSIS
+    Finds several strings in files, as plain text (with line numbers) or as hex-encoded bytes.
+.DESCRIPTION
+    Default strings: password, secret, token. Prints the file, the string found and the line.
+.PARAMETER SearchRoot
+    Folder to search recursively (default: current folder).
+.PARAMETER SearchStrings
+    One or more strings to find.
+.EXAMPLE
+    .\SearchString2.ps1 -SearchRoot "C:\Temp" -SearchStrings "password","apikey"
+.NOTES
+    Author  : <confirm>
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Run manually
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/PowerShell/General
+#>
+
 param (
     [string]$SearchRoot = ".",
     [string[]]$SearchStrings = @("password", "secret", "token")

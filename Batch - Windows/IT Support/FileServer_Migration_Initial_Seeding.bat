@@ -1,5 +1,19 @@
 @Echo off
-REM Author: Victor Valentin
+REM ==============================================================================
+REM FileServer_Migration_Initial_Seeding.bat
+REM   First pass of a file server migration: copies all files with robocopy (/e /zb /copyall).
+REM
+REM Run from the destination server against the live source. Files in use are skipped. Reboot the source
+REM server afterwards, then run FileServer_Migration_Copy_Changes.bat.
+REM
+REM Author  : Victor Valentin
+REM Updated : <yyyy-mm-dd>
+REM Tested  : File shares migrated Windows Server 2003 to 2012 (older test); 2019/2022 untested
+REM Context : Run manually from the destination server
+REM Requires: Admin rights; replace the <placeholders> (server name, log path, source, destination)
+REM Link    : https://github.com/subseven-oax/itclickpro-public/tree/main/Batch%20-%20Windows/IT%20Support
+REM ==============================================================================
+
 REM This script kicks off the seeding of files from a live Windows File Server to a another one, normally an upgraded version or simply to consolidate servers
 REM Tested migrating file shares from Windows 2003 to Windows 2012 (this was a while back I know), it is assumed it would work on 2019/2022 servers but please test first
 REM It is assumed that this script is run from the Destination Server, this will copy all files except the ones in use as they are locked by users

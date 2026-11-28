@@ -1,10 +1,20 @@
-﻿# This script is intended to be used on Windows 10/11 x64 or ARM64 only. Architecture x86 not supported in this script.
-# Checks online for the latest version of FoxitReader client and installs it or upgrades existing installation if required.
-# Please note it installs the Evergreen PowerShell module https://www.powershellgallery.com/packages/Evergreen/
-# This script could be modified to work with other applications supported by the Evergreen module
-# Run "Get-EvergreenEndpoint" to see the list of Apps supported by Evergreen
-
-# Written by Victor Valentin
+﻿<#
+.SYNOPSIS
+    Remediation: installs or upgrades Foxit Reader to the latest version.
+.DESCRIPTION
+    Gets the latest English MSI with the Evergreen module and installs it silently (/quiet /norestart).
+    Installs the Evergreen module (AllUsers). Evergreen supports other apps: run Get-EvergreenEndpoint.
+.NOTES
+    Author  : Victor Valentin
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Intune remediation (remediation script), run-as account: <confirm>
+    Requires: Windows 10/11 x64 or ARM64 (x86 not supported); PowerShell Gallery access; admin/SYSTEM
+              rights
+    Exit    : No explicit exit code
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/Intune/UpgradeFoxitReaderRemedation
+#>
 
 # Function to get the installed version of FoxitReader using WMI
 function Get-FoxitReaderVersion {

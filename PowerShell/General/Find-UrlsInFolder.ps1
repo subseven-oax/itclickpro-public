@@ -1,3 +1,22 @@
+<#
+.SYNOPSIS
+    Finds URLs in the files of a folder tree, as plain text and as hex-encoded text.
+.DESCRIPTION
+    Reads every file under the search root, lists URLs found per line and tries to decode hex-encoded
+    http/https/ftp URLs from the raw bytes.
+.PARAMETER SearchRoot
+    Folder to search recursively (default: current folder).
+.EXAMPLE
+    .\Find-UrlsInFolder.ps1 -SearchRoot "C:\Temp"
+.NOTES
+    Author  : <confirm>
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Run manually
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/PowerShell/General
+#>
+
 param (
     [string]$SearchRoot = "."
 )

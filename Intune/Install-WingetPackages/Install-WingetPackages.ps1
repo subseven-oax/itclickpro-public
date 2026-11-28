@@ -1,3 +1,20 @@
+<#
+.SYNOPSIS
+    Installs Winget packages, bootstrapping WinGet first if it is missing.
+.DESCRIPTION
+    Set $WingetPackages (IDs) and $WingetSource (one source per package). The example installs Firefox,
+    Foxit Reader and Visual Studio Code from msstore.
+.NOTES
+    Author  : <confirm>
+    Updated : <yyyy-mm-dd>
+    Tested  : Intune and Windows Sandbox (per script comments)
+    Context : Intune platform script, or run directly
+    Requires: Internet access; installs the Microsoft.WinGet.Client module if needed
+    Exit    : $LASTEXITCODE of the last install (reporting only)
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/Intune/Install-WingetPackages
+#>
+
 # This script can be run directly on a device or deployed with tools such as Intune (successfuly tested in Intune)
 # This was also successfuly tested in a Windows Sandbox VM
 

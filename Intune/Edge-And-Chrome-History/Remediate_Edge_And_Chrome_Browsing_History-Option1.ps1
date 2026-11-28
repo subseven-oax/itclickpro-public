@@ -1,4 +1,23 @@
-﻿function Get-EdgeHistory {
+﻿<#
+.SYNOPSIS
+    Remediation (Option 1): exports Edge and Chrome history to CSV and emails it through Outlook.
+.DESCRIPTION
+    Writes edge_history.csv and chrome_history.csv to C:\Admin and sends them as attachments using the
+    Outlook COM object. The message stays in the user's Sent Items.
+.NOTES
+    Author  : <confirm>
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Intune remediation (remediation script), run with the logged-on credentials (per README)
+    Requires: Outlook installed and configured; set the recipient address and paths (marked CHANGE)
+    Exit    : No explicit exit code
+    Privacy : Collects users' browsing data. Tell users and check your policy and legal requirements
+              first.
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/Intune/Edge-And-Chrome-History
+#>
+
+function Get-EdgeHistory {
     $Path = "$Env:systemdrive\Users\$Env:USERNAME\AppData\Local\Microsoft\Edge\User Data\Default\History"
     if (-not (Test-Path -Path $Path)) {
         Write-Verbose "[!] Could not find Chrome History for username: $Env:USERNAME"

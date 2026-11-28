@@ -1,19 +1,22 @@
 <#
 .SYNOPSIS
-    Updates the CreationTime of MP4 files based on timestamps embedded in their filenames.
-
+    Sets the creation time of MP4 files from timestamps in their filenames.
 .DESCRIPTION
-    This script scans a specified directory for MP4 files ending in '_Converted'. It parses the filename 
-    using regular expressions to extract date and time information (supporting 'yyyymmdd_hhmmss' or 
-    'yyyy-mm-dd hh-mm-ss' formats) and applies that timestamp to the file's CreationTime property.
-
+    Scans a folder for *_Converted.mp4, reads 'yyyymmdd_hhmmss' or 'yyyy-mm-dd hh-mm-ss' from the
+    filename and applies it to CreationTime. Similar to Set-Video-Timestamps.ps1.
 .PARAMETER FolderPath
-    The full path to the directory containing the MP4 files you wish to process.
-
+    Full path of the folder containing the MP4 files.
 .EXAMPLE
-    .\UpdateVideoDates.ps1 -FolderPath "C:\Users\Name\Videos\Converted"
-    Processes all matching files in the specified folder and updates their creation dates.
+    .\UpdateMp4Timestamps.ps1 -FolderPath "C:\Users\Name\Videos\Converted"
+.NOTES
+    Author  : <confirm>
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Run manually
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/PowerShell/General
 #>
+
 param (
     [Parameter(Mandatory=$true, HelpMessage="Enter the path to the folder containing your MP4 files.")]
     [string]$FolderPath

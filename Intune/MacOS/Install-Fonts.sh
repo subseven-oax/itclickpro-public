@@ -1,7 +1,18 @@
 #!/bin/bash
 
-# Make sure you make this file executable by running `chmod +x Install-Fonts.sh` before running it.
-# To run it, use `./Install-Fonts.sh`.
+# ==============================================================================
+# Install-Fonts.sh
+#   Downloads a ZIP of fonts and installs the .ttf/.otf files into ~/Library/Fonts.
+#
+# Set FONT_ZIP_URL (currently a placeholder). Make it executable first: chmod +x Install-Fonts.sh
+#
+# Author  : <confirm>
+# Updated : <yyyy-mm-dd>
+# Tested  : <confirm>
+# Context : Intune shell script for macOS, or run manually; run-as user or root: <confirm>
+# Requires: macOS, internet access to the ZIP URL
+# Link    : https://github.com/subseven-oax/itclickpro-public/tree/main/Intune/MacOS
+# ==============================================================================
 
 # URL of the ZIP file containing fonts
 FONT_ZIP_URL="https://example.com/path/to/fonts.zip"

@@ -1,3 +1,20 @@
+<#
+.SYNOPSIS
+    Detection: is RustDesk installed and at the latest GitHub release?
+.DESCRIPTION
+    Reads the latest release from github.com/rustdesk/rustdesk and compares it with the installed
+    version in the registry. Pairs with Remediate-RustDeskClient.ps1.
+.NOTES
+    Author  : <confirm>
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Intune remediation (detection script), run-as account: <confirm>
+    Requires: Windows x64; internet access to github.com
+    Exit    : 0 = latest version installed, 1 = not installed, outdated or error
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/Intune/Install-RustDeskClient
+#>
+
 # Define path for RustDesk executable
 $FilePath = "C:\Program Files\RustDesk\rustdesk.exe"
 

@@ -1,8 +1,21 @@
-# Script to configure regional settings to English UK on Azure Virtual Machines
-# Author: Victor Valentin
-# Pre-requisite:  Have the XML file exported from a machine with the right settings, and make the file available over the internet i.e. stored in GitHub or any other platform
-# To export regional settings to XML run the following command:  get-culture | select * | export-clixml <PATH>\Regional.xml
-# In this example the XML file is stored in my public GitHub repo and it the file contains English UK configuration
+<#
+.SYNOPSIS
+    Sets regional settings to English (UK) on an Azure Windows VM, then restarts it.
+.DESCRIPTION
+    Downloads an exported regional-settings XML (in this repo), applies it with intl.cpl, then sets
+    system locale, user language, culture, home location (GeoId 242) and time zone (GMT Standard Time).
+    To export your own: get-culture | select * | export-clixml <PATH>\Regional.xml
+.NOTES
+    Author  : Victor Valentin
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Run on the Azure VM (custom script extension or similar): <confirm>
+    Requires: An exported regional-settings XML reachable by URL; admin rights; a D: drive (temporary
+              file)
+    Warning : Restarts the VM after 40 seconds.
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/Intune/Windows/AzureVM_RegionalSettings
+#>
 
 # Downdload XML file
 $XMLfileURL = "https://github.com/subseven-oax/itclickpro-public/raw/main/Intune/Windows/AzureVM_RegionalSettings/AzureVM-GB-RegionalSettings.xml"  # Replace URL with the one for your XML file

@@ -1,6 +1,19 @@
-# This script has being written assuming Tamper Protection has been disabled on the devices
-# This script is to be deployed via Microsoft Intune
-# Written by Victor Valentin
+<#
+.SYNOPSIS
+    Uninstalls the Sophos Endpoint Agent.
+.DESCRIPTION
+    Runs SophosUninstall.exe --quiet (Core Agent 2022.4 and later) and uninstallgui.exe --quiet (2022.2
+    and older) when present.
+.NOTES
+    Author  : Victor Valentin
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Deployed via Intune; run-as: <confirm>
+    Requires: Tamper Protection disabled on the device
+    Exit    : $LASTEXITCODE (reporting only)
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/Intune/Uninstall-Scripts
+#>
 
 # Full path of executable file file
 $file = 'C:\Program Files\Sophos\Sophos Endpoint Agent\SophosUninstall.exe'

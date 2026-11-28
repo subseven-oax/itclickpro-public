@@ -1,4 +1,22 @@
-﻿# Define the file path
+﻿<#
+.SYNOPSIS
+    Detection (Option 1): is the browsing-history CSV missing or older than 1 day?
+.DESCRIPTION
+    Exits 1 when C:\Admin\chrome_history.csv does not exist or is older than the threshold (1 day),
+    which triggers the remediation. Change the number of days to collect less often.
+.NOTES
+    Author  : <confirm>
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Intune remediation (detection), run with the logged-on credentials (per README)
+    Exit    : 0 = CSV recent, 1 = CSV missing or old
+    Privacy : Collects users' browsing data. Tell users and check your policy and legal requirements
+              first.
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/Intune/Edge-And-Chrome-History
+#>
+
+# Define the file path
 $filePath = "C:\\Admin\\chrome_history.csv"
 
 # Check if the file exists

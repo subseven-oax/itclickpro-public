@@ -1,6 +1,17 @@
-# This script has been tested on Windows x64 with Firefox x64 installed
-# This script is to be deployed via Microsoft Intune
-# Written by Victor Valentin
+<#
+.SYNOPSIS
+    Uninstalls Mozilla Firefox (x64) silently using its helper.exe.
+.DESCRIPTION
+    Runs C:\Program Files\Mozilla Firefox\uninstall\helper.exe /s when the file exists.
+.NOTES
+    Author  : Victor Valentin
+    Updated : <yyyy-mm-dd>
+    Tested  : Windows x64 with Firefox x64, versions 98.0.1 to 125.0.3
+    Context : Deployed via Intune; run-as: <confirm>
+    Exit    : $LASTEXITCODE (reporting only)
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/Intune/Uninstall-Scripts
+#>
 
 # Full path of uninstall executable file file
 $file = 'C:\Program Files\Mozilla Firefox\uninstall\helper.exe'

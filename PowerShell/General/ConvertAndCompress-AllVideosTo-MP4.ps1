@@ -1,35 +1,31 @@
 <#
-Script to convert and compress video files to MP4 using FFmpeg
-Converts MOV and MP4 files, excludes already converted files, and archives originals
-
 .SYNOPSIS
-Converts and compresses video files to MP4 using FFmpeg.
-
+    Converts and compresses MOV and MP4 videos to MP4 with FFmpeg.
 .DESCRIPTION
-This script processes MOV and MP4 files in a source folder, converts them to MP4 with optional codecs/CRF,
-ignores files already marked "_converted", and moves the originals to an archive folder.
-
+    Skips files already named *_converted, writes the result next to the source and moves the original
+    to the archive folder after a successful conversion.
 .PARAMETER SourceFolder
-Path to the folder containing source video files.
-
+    Folder with the source video files.
 .PARAMETER ArchiveFolder
-Path to the folder where original files will be archived after successful conversion.
-
+    Folder where originals are moved after a successful conversion (created if missing).
 .PARAMETER VideoCodec
-(Optional) Video codec to use (default: libx264).
-
+    Optional. Video codec (default: libx264).
 .PARAMETER Pixel_Format
-(Optional) Pixel format to use (default: yuv420p).
-
+    Optional. Pixel format (default: yuv420p).
 .EXAMPLE
-# basic usage with defaults
-PS> .\ConvertAndCompress-AllVideosTo-MP4.ps1 -SourceFolder "C:\Videos" -ArchiveFolder "C:\Archive"
-
+    .\ConvertAndCompress-AllVideosTo-MP4.ps1 -SourceFolder "C:\Videos" -ArchiveFolder "C:\Archive"
 .EXAMPLE
-# specify codecs and quality
-PS> .\ConvertAndCompress-AllVideosTo-MP4.ps1 -SourceFolder "C:\Videos" -ArchiveFolder "C:\Archive" -VideoCodec h264_nvenc -Pixel_Format yuv420p
+    .\ConvertAndCompress-AllVideosTo-MP4.ps1 -SourceFolder "C:\Videos" -ArchiveFolder "C:\Archive" -VideoCodec h264_nvenc
+.NOTES
+    Author  : <confirm>
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Run manually
+    Requires: FFmpeg on the PATH
+    Exit    : 1 = source folder not found, 0 = nothing to convert or finished
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/PowerShell/General
 #>
-
 
 param(
     [Parameter(Mandatory=$true)]

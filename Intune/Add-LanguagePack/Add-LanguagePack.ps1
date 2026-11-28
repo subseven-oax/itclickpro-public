@@ -1,3 +1,20 @@
+<#
+.SYNOPSIS
+    Installs every Windows capability for a language (e.g. ja-JP) so all its components are available.
+.DESCRIPTION
+    Wrapper script: the Add-LanguagePack function below does the work, and the call at the bottom sets
+    the language (currently ja-JP). The language itself is not enabled; users add it in Settings.
+.NOTES
+    Author  : Victor Valentin
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Intune platform script, or run directly; run-as account: <confirm>
+    Requires: Admin/SYSTEM rights, internet access (DISM downloads the capabilities)
+    Exit    : $LASTEXITCODE (0 = success, for reporting only)
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/Intune/Add-LanguagePack
+#>
+
 function Add-LanguagePack {
     <#
     .SYNOPSIS

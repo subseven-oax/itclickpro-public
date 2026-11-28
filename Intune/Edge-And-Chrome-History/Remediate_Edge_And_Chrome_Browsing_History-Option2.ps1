@@ -1,4 +1,24 @@
-﻿# Define email parameters, I am using Brevo service to send email, please make sure you change settings according to your needs
+﻿<#
+.SYNOPSIS
+    Remediation (Option 2): emails copies of the Edge and Chrome History databases through Brevo SMTP.
+.DESCRIPTION
+    Copies the SQLite History files to C:\Admin\HistoryFiles and sends them with Send-MailMessage.
+    Nothing is left in the user's mailbox. Open the files with an SQLite browser.
+.NOTES
+    Author  : <confirm>
+    Updated : <yyyy-mm-dd>
+    Tested  : <confirm>
+    Context : Intune remediation (remediation script), run with the logged-on credentials (per README)
+    Requires: SMTP relay (Brevo) credentials and sender/recipient addresses set in the script
+    Exit    : 0 = sent, throws on failure
+    Warning : SMTP credentials are stored in plain text in the script. Use a restricted SMTP key.
+    Privacy : Collects users' browsing data. Tell users and check your policy and legal requirements
+              first.
+.LINK
+    https://github.com/subseven-oax/itclickpro-public/tree/main/Intune/Edge-And-Chrome-History
+#>
+
+# Define email parameters, I am using Brevo service to send email, please make sure you change settings according to your needs
 # This script assumes Brevo (or similar service) is already configured correctly and allows sending emails from specific email addresses, also that the relevant SPF record changes have been configured to allow Brevo sending emails using your chosen domain
 $smtpServer = "smtp-relay.brevo.com"
 $smtpPort = 587

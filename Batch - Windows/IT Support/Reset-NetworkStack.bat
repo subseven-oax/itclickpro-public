@@ -1,4 +1,20 @@
 @echo off
+REM ==============================================================================
+REM Reset-NetworkStack.bat
+REM   Resets the Windows network stack: DNS cache, DHCP lease, IP and TCP stacks, Winsock, WinHTTP proxy.
+REM
+REM Prompts before running and shows the new configuration at the end. A restart is recommended.
+REM
+REM Author  : <confirm>
+REM Updated : <yyyy-mm-dd>
+REM Tested  : <confirm>
+REM Context : Run manually
+REM Requires: Run as administrator (exits if not)
+REM Exit    : 1 = not running as administrator
+REM Warning : Releases the DHCP lease and resets TCP/IP, so remote sessions (RDP/SSH) will drop.
+REM Link    : https://github.com/subseven-oax/itclickpro-public/tree/main/Batch%20-%20Windows/IT%20Support
+REM ==============================================================================
+
 REM Reset Network Stack Script
 REM This script resets the network stack on Windows using ipconfig and netsh commands
 
