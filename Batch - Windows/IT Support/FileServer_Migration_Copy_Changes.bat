@@ -7,7 +7,7 @@ REM Run from the destination server after the initial seeding and after rebootin
 REM files that were locked during the first pass are copied.
 REM
 REM Author  : Victor Valentin
-REM Updated : <yyyy-mm-dd>
+REM Updated : Unknown
 REM Tested  : File shares migrated Windows Server 2003 to 2012 (older test); 2019/2022 untested
 REM Context : Run manually from the destination server
 REM Requires: Admin rights; replace the <placeholders> (server name, log path, source, destination)

@@ -5,9 +5,9 @@ REM   Resets the Windows network stack: DNS cache, DHCP lease, IP and TCP stacks
 REM
 REM Prompts before running and shows the new configuration at the end. A restart is recommended.
 REM
-REM Author  : <confirm>
-REM Updated : <yyyy-mm-dd>
-REM Tested  : <confirm>
+REM Author  : Victor Valentin
+REM Updated : Unknown
+REM Tested  : Yes, on multiple devices. A fix is not guaranteed: whether it resolves the issue depends on its underlying cause.
 REM Context : Run manually
 REM Requires: Run as administrator (exits if not)
 REM Exit    : 1 = not running as administrator
